@@ -5,7 +5,7 @@ Revival server for the Metroid Prime 3 Preview channel.
 <br><br>
 <table align="center">
   <tr><th colspan="2">Images</th></tr>
-  <tr><td><img src="https://assets.idkwhereisthis.name/mp3p-revival/1.png" width="320" height="240"></td><td><img src="https:/assets.idkwhereisthis.name/mp3p-revival/2.png" width="320" height="240"></td>
+  <tr><td><img src="https://assets.idkwhereisthis.name/mp3p-revival/1.png" width="320" height="240"></td><td><img src="https://assets.idkwhereisthis.name/mp3p-revival/2.png" width="320" height="240"></td>
   </tr>
 </table>
 </div>
